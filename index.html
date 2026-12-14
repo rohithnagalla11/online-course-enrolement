@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online Course Enrollment System</h1>
+        <p>Student Course Management Dashboard</p>
+
+        <div class="controls">
+            <label>Select Department:</label>
+            <select id="department">
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+                <option value="All">All Departments</option>
+            </select>
+
+            <label>Select Course:</label>
+            <select id="course">
+                <option value="JavaScript">JavaScript</option>
+                <option value="React JS">React JS</option>
+                <option value="Python">Python</option>
+            </select>
+
+            <button onclick="displayData()">Show Results</button>
+        </div>
+
+        <h2>Student Records</h2>
+        <div id="records"></div>
+
+        <h2>Enrolled Student Names</h2>
+        <div id="names"></div>
+
+        <h2>Enrollment Statistics</h2>
+        <div id="statistics"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

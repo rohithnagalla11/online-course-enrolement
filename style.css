@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #263c78;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+.controls {
+    background: #f3f5fb;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+select, button {
+    padding: 10px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #263c78;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #405ba8;
+}
+
+h2 {
+    color: #263c78;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #263c78;
+    color: white;
+}
+
+.enrolled {
+    color: green;
+    font-weight: bold;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.result-box {
+    background: #f3f5fb;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
